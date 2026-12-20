@@ -1,6 +1,6 @@
 # `ruby-lsp-rubyfmt-formatter`
 
-A [Ruby LSP](https://github.com/Shopify/ruby-lsp) add-on that provides formatting support using [rubyfmt](https://github.com/fables-tales/rubyfmt).
+A [Ruby LSP](https://github.com/Shopify/ruby-lsp) add-on that provides formatting support using [rubyfmt](https://forge.external.talenet.org/fable/rubyfmt).
 
 ## Installation
 
@@ -32,7 +32,7 @@ Once installed, configure your VSCode settings to use rubyfmt as the formatter:
 
 By default, the extension uses the `rubyfmt` in your PATH, or see the configuration options below for passing a specific path.
 
-For instructions on installing `rubyfmt` itself, see [the docs](https://github.com/fables-tales/rubyfmt?tab=readme-ov-file#how-do-i-use-it).
+For instructions on installing `rubyfmt` itself, see [the docs](https://forge.external.talenet.org/fable/rubyfmt?tab=readme-ov-file#installation).
 
 ### Configuration Options
 
